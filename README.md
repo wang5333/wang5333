@@ -1,6 +1,6 @@
 # Hi, I'm Karvis (`wang5333`)
 
-Independent developer building deterministic **AI coding agent & MCP developer tools** and contributing bug fixes and features across open-source ecosystems (**Codex / MCP / Dify / Nx / TanStack / Claude-Cage / Repomix / shadcn-ui / Bruno**).
+Independent developer building deterministic **AI coding agent & MCP developer tools** and contributing bug fixes and features across open-source ecosystems (**Codex / MCP / Dify / TanStack / Reka UI / Nx / Claude-Cage / Repomix / shadcn-ui / Bruno**).
 
 ---
 
@@ -21,6 +21,8 @@ Independent developer building deterministic **AI coding agent & MCP developer t
 - **[Lee-xeo/Claude-Cage#1589](https://github.com/Lee-xeo/Claude-Cage/pull/1589)** — Support Bundle ID override during iOS IPA build & export
 
 ### Active Engineering PRs Under Review
+- **[TanStack/router#9197](https://github.com/TanStack/router/pull/9197)** — `fix(router-core): only carry path-derived scroll offsets for the same element`
+- **[unovue/reka-ui#3627](https://github.com/unovue/reka-ui/pull/3627)** — `fix(DateField): handle mobile virtual keyboard input via beforeinput`
 - **[langgenius/dify#48495](https://github.com/langgenius/dify/pull/48495)** — `fix(api): guard non-string transfer_method in file reference parser`
 - **[langgenius/dify#48497](https://github.com/langgenius/dify/pull/48497)** — `fix(api): resolve tool file references in agent session snapshots`
 - **[stablyai/orca#67777](https://github.com/stablyai/orca/pull/67777)** — `fix(bots): keep working spinner visible when another chat recently failed`
