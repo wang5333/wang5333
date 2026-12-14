@@ -21,6 +21,7 @@ Independent developer building deterministic **AI coding agent & MCP developer t
 - **[Lee-xeo/Claude-Cage#1589](https://github.com/Lee-xeo/Claude-Cage/pull/1589)** — Support Bundle ID override during iOS IPA build & export
 
 ### Active Engineering PRs Under Review
+- **[stablyai/orca#67777](https://github.com/stablyai/orca/pull/67777)** — `fix(bots): keep working spinner visible when another chat recently failed`
 - **[stablyai/orca#59389](https://github.com/stablyai/orca/pull/59389)** — `fix(ai-vault-search): index archived Codex sessions`
 - **[modelcontextprotocol/typescript-sdk#3284](https://github.com/modelcontextprotocol/typescript-sdk/pull/3284)** — `fix(server,node): surface stateless transport reuse via onerror and JSON-RPC 500`
 - **[yamadashy/repomix#2106](https://github.com/yamadashy/repomix/pull/2106)** — `fix(core): use tree-sitter to strip JS/TS/JSX/TSX comments`
