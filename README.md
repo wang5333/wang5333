@@ -1,0 +1,36 @@
+# Hi, I'm Karvis (`wang5333`)
+
+Independent developer building deterministic **AI coding agent & MCP developer tools** and contributing bug fixes and features across open-source ecosystems (**Codex / MCP / Nx / TanStack / Claude-Cage / Repomix / shadcn-ui / Bruno**).
+
+---
+
+## Featured Open Source Projects
+
+- **[AgentReady](https://github.com/wang5333/Agent-ready)** — Zero-dependency CLI, library, and GitHub Action that audits, scores (`0–100`), and scaffolds repository readiness for **OpenAI Codex**, **Claude Code**, **Cursor**, and **MCP** agents. Validates `.codex/config.toml` & MCP JSON configs, catches `AGENTS.md` ↔ `package.json` script drift, exports **SARIF 2.1.0**, and scaffolds a JSON-RPC 2.0 project-local MCP stdio server.
+- **[oink-ddc-sync](https://github.com/wang5333/oink-ddc-sync)** — Event-driven macOS + Windows DDC/CI monitor input switcher & cursor utility for shared-display workflows.
+- **[claude-to-dsh](https://github.com/wang5333/claude-to-dsh)** — MCP tool bridging Claude sessions into local desktop agent workflows.
+
+---
+
+## Selected Upstream Contributions
+
+### Merged
+- **[nrwl/nx#36169](https://github.com/nrwl/nx/pull/36169)** — `fix(core): detect unquoted codex mcp config` *(OpenAI Codex MCP config detection in Nx)*
+- **[Lee-xeo/Claude-Cage#1585](https://github.com/Lee-xeo/Claude-Cage/pull/1585)** — Side-by-side split workspace support for default Desktop and standalone instances
+- **[Lee-xeo/Claude-Cage#1587](https://github.com/Lee-xeo/Claude-Cage/pull/1587)** — Fix macOS shared clipboard breaking Excel cell copy state & align Linux/guest spreadsheet format detection
+- **[Lee-xeo/Claude-Cage#1589](https://github.com/Lee-xeo/Claude-Cage/pull/1589)** — Support Bundle ID override during iOS IPA build & export
+
+### Active Engineering PRs Under Review
+- **[stablyai/orca#59389](https://github.com/stablyai/orca/pull/59389)** — `fix(ai-vault-search): index archived Codex sessions`
+- **[modelcontextprotocol/typescript-sdk#3284](https://github.com/modelcontextprotocol/typescript-sdk/pull/3284)** — `fix(server,node): surface stateless transport reuse via onerror and JSON-RPC 500`
+- **[yamadashy/repomix#2106](https://github.com/yamadashy/repomix/pull/2106)** — `fix(core): use tree-sitter to strip JS/TS/JSX/TSX comments`
+- **[TanStack/query#12789](https://github.com/TanStack/query/pull/12789)** — `fix(svelte-query): unsubscribe observer when $effect.root is disposed`
+- **[TanStack/router#9125](https://github.com/TanStack/router/pull/9125)** — `perf(start-plugin-core): exclude node_modules from import-protection transform filter`
+- **[shadcn-ui/ui#11050](https://github.com/shadcn-ui/ui/pull/11050)** — `fix(cli): resolve aliases from referenced vite tsconfig`
+- **[Lee-xeo/Claude-Cage#1682](https://github.com/Lee-xeo/Claude-Cage/pull/1682)** — Follow-up UX & split-pane polish for `#1585` *(12/12 cross-platform CI checks passing)*
+
+---
+
+## Focus Areas
+
+`TypeScript / Node.js` · `Python` · `AI Agent Tooling (Codex / MCP / AGENTS.md)` · `Developer Experience & CI Automation` · `Cross-platform Desktop Tooling`
