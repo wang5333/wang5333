@@ -1,10 +1,12 @@
-# Hi, I'm Karvis (`wang5333`)
+# Hi, I'm Karvis
 
-Independent developer building deterministic **AI coding agent & MCP developer tools** and contributing bug fixes and features across open-source ecosystems (**Codex / MCP / Dify / TanStack / Reka UI / Nx / Claude-Cage / Repomix / shadcn-ui / Bruno**).
+I created and maintain **[Ramo · 千枝](https://github.com/wang5333/ramo)**, a free, open-source mind mapping app built in Rust for macOS, Windows, and Linux.
 
----
+Open an existing `.xmind` file, edit it offline, and save it in the same format. You can also connect an AI assistant through MCP, watch it edit your map, and undo changes right in the app.
 
-## Featured Open Source Projects
+**[Download Ramo](https://github.com/wang5333/ramo/releases/latest)** · [Source code](https://github.com/wang5333/ramo) · [简体中文](https://github.com/wang5333/ramo/blob/HEAD/README.zh-CN.md) · [Report an issue](https://github.com/wang5333/ramo/issues)
+
+## Other Open Source Projects
 
 - **[AgentReady](https://github.com/wang5333/Agent-ready)** (`npx github:wang5333/Agent-ready doctor`) — Zero-dependency CLI, library (with bundled TypeScript declarations), and GitHub Action that audits, scores (`0–100`), and scaffolds repository readiness for **OpenAI Codex**, **Claude Code**, **Cursor**, and **MCP** agents. Validates `.codex/config.toml` & MCP JSON configs, catches `AGENTS.md` ↔ `package.json` script drift, exports **SARIF 2.1.0**, and scaffolds a JSON-RPC 2.0 project-local MCP stdio server.
 - **[oink-ddc-sync](https://github.com/wang5333/oink-ddc-sync)** — Event-driven macOS + Windows DDC/CI monitor input switcher & cursor utility for shared-display workflows.
@@ -38,4 +40,4 @@ Independent developer building deterministic **AI coding agent & MCP developer t
 
 ## Focus Areas
 
-`TypeScript / Node.js` · `Python` · `AI Agent Tooling (Codex / MCP / AGENTS.md)` · `Developer Experience & CI Automation` · `Cross-platform Desktop Tooling`
+`Rust` · `TypeScript / Node.js` · `Python` · `AI Agent Tooling (Codex / MCP / AGENTS.md)` · `Developer Experience & CI Automation` · `Cross-platform Desktop Tooling`
